@@ -1,0 +1,14 @@
+# --- Source / input documents (contain original template company data) ---
+SPEC.txt
+tihuan.txt
+
+# --- Build artifacts ---
+zerunanyx-site.zip
+*.zip
+
+# --- Local dev / verification leftovers ---
+_preview-server.mjs
+*.log
+node_modules/
+.DS_Store
+Thumbs.db
